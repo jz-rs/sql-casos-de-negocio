@@ -2,6 +2,8 @@
 
 Tres casos de bases de datos relacionales que resolví con SQL: uno de **diseño**, uno de **migración de un modelo sin perder datos** y uno de **integridad con triggers y procedimientos almacenados**.
 
+**Año:** 2024
+
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?logo=microsoftsqlserver&logoColor=white&style=flat-square)
 ![T-SQL](https://img.shields.io/badge/T--SQL-4D4D4D?style=flat-square)
 ![Modelo relacional](https://img.shields.io/badge/Modelo-relacional-1565C0?style=flat-square)
